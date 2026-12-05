@@ -13,8 +13,8 @@ h1{color:#f00;font-size:32px}
 .sub2{color:#ccc;font-size:13px}
 .box1{background:#f00;padding:12px}
 .box1{border-radius:18px}
-.box2{background:#7c3aed;padding:18px}
-.box2{border-radius:20px}
+.roxo{background:#7c3aed;padding:18px}
+.roxo{border-radius:20px}
 .box3{background:#1e1e1e;padding:16px}
 .box3{border-radius:20px;text-align:left}
 .btn{padding:10px 14px;border-radius:12px}
@@ -58,7 +58,7 @@ audio{display:block;border-radius:10px}
 
 <br>
 
-<div class="box2">
+<div class="roxo">
 <div style="font-size:28px">✨</div>
 <h2>Pergunte ao Muse</h2>
 <p>Setlist thrash ou indica um som</p>
