@@ -8,18 +8,20 @@
 <body style="background:#111;color:#fff;font-family:Arial;text-align:center;padding:20px">
 
 <h1 style="color:#ff7b00;font-size:30px;margin-bottom:6px">Nels1Rocks.Radio</h1>
-<p style="color:#ccc;font-size:13px">Heavy Metal 24h - Aperte o play</p>
+<p style="color:#ccc;font-size:13px">Heavy Metal 24h - Escolhe a radio e aperta o PLAY do player</p>
 <p style="font-size:50px;margin:10px 0">🤘</p>
 
-<!-- PLAYER QUE NAO TRAVA -->
+<!-- PLAYER CORRIGIDO - NAO TRAVA MAIS -->
 <div style="background:#ff2a5f;padding:15px;border-radius:15px;max-width:420px;margin:0 auto">
-  <p style="font-weight:bold;margin-bottom:10px">CLIQUE PRA TOCAR:</p>
-  <button onclick="tocar('https://ice1.somafm.com/metal-128-mp3')" style="background:#fff;color:#000;border:0;padding:12px 18px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">PLAY SomaFM</button>
-  <button onclick="tocar('https://stream.laut.fm/metal')" style="background:#fff;color:#000;border:0;padding:12px 18px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">PLAY Laut</button>
-  <button onclick="tocar('https://stream.zeno.fm/0r0xa792kwzuv')" style="background:#fff;color:#000;border:0;padding:12px 18px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">PLAY Zeno</button>
-  <br><br>
-  <audio id="radio" controls style="width:100%"></audio>
-  <p id="status" style="font-size:12px">Parado. Clique em PLAY.</p>
+  <p style="font-weight:bold;margin-bottom:10px">1 - ESCOLHE A RADIO:</p>
+  <button onclick="tocar('https://ice1.somafm.com/metal-128-mp3')" style="background:#fff;color:#000;border:0;padding:12px 16px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">SomaFM</button>
+  <button onclick="tocar('https://stream.laut.fm/metal')" style="background:#fff;color:#000;border:0;padding:12px 16px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">Laut</button>
+  <button onclick="tocar('https://stream.zeno.fm/0r0xa792kwzuv')" style="background:#fff;color:#000;border:0;padding:12px 16px;border-radius:10px;font-weight:bold;margin:4px;cursor:pointer">Zeno</button>
+  <p id="status" style="font-size:13px;margin:12px 0">Parado. Escolhe uma radio acima.</p>
+  <p style="font-size:12px;margin-bottom:6px">2 - AGORA APERTA O PLAY AQUI EMBAIXO</p>
+  <audio id="radio" controls preload="none" style="width:100%"></audio>
+  <p style="font-size:11px;margin-top:10px">Se nao tocar, clica aqui pra abrir direto:</p>
+  <a id="abrir" href="https://ice1.somafm.com/metal-128-mp3" target="_blank" style="color:#fff;font-size:12px;font-weight:bold">Abrir sinal direto no navegador</a>
 </div>
 
 <br>
@@ -41,16 +43,4 @@
   <p id="muse-resposta" style="font-size:13px;margin:10px 0;min-height:40px">E ai, o que voce quer ouvir? Clica num botao aqui embaixo</p>
   <button onclick="museFalar(1)" style="background:#ff2a5f;color:#fff;border:0;padding:9px 12px;border-radius:10px;font-weight:bold;cursor:pointer;margin:3px">Me indica um som</button>
   <button onclick="museFalar(2)" style="background:#ff7b00;color:#fff;border:0;padding:9px 12px;border-radius:10px;font-weight:bold;cursor:pointer;margin:3px">Qual o setlist?</button>
-  <button onclick="museFalar(3)" style="background:#7c3aed;color:#fff;border:0;padding:9px 12px;border-radius:10px;font-weight:bold;cursor:pointer;margin:3px">Voce e o Ultron?</button>
-</div>
-
-<br>
-
-<!-- SETLIST COMPLETO -->
-<div style="background:#1e1e1e;padding:18px;border-radius:20px;max-width:420px;margin:0 auto;text-align:left">
-  <p style="color:#facc15;font-weight:bold;font-size:14px;margin-bottom:12px;text-align:center">SETLIST - HEAVY METAL 24H</p>
-  <p style="font-size:13px;line-height:2.1">
-  <b style="color:#ff9e44">01.</b> Metallica - Master of Puppets<br>
-  <b style="color:#ff9e44">02.</b> Iron Maiden - The Trooper<br>
-  <b style="color:#ff9e44">03.</b> Black Sabbath - Paranoid<br>
-  <b style="color:#ff9e44">04.</b> Slayer - Raining Blood<br
+  <button onclick="museF
