@@ -2,113 +2,55 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nels1Rocks.Radio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NELS1ROCKS RADIO</title>
 <style>
-body{background:#111;color:#fff}
-body{font-family:Arial;text-align:center}
-body{padding:20px}
-h1{color:#f00;font-size:32px}
-.sub{color:#ff7597;font-size:11px}
-.sub2{color:#ccc;font-size:13px}
-.box1{background:#f00;padding:12px}
-.box1{border-radius:18px}
-.roxo{background:#7c3aed;padding:18px}
-.roxo{border-radius:20px}
-.box3{background:#1e1e1e;padding:16px}
-.box3{border-radius:20px;text-align:left}
-.btn{padding:10px 14px;border-radius:12px}
-.btn{font-weight:bold;margin:4px;cursor:pointer}
-.btn1{background:#f00;color:#fff;border:0}
-.btn2{background:#222;color:#fc0}
-.btn2{border:1px solid #f00}
-.link{background:#fff;color:#7c3aed}
-.link{display:block;padding:12px}
-.link{border-radius:12px;font-weight:bold}
-.link{text-decoration:none;margin-top:12px}
-audio{width:100%;height:44px}
-audio{display:block;border-radius:10px}
+*{box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial,sans-serif;margin:0;padding:14px}
+.wrap{max-width:420px;margin:0 auto}
+.top{font-size:11px;color:#888;display:flex;justify-content:space-between}
+.top b{color:#e50000}
+h1{text-align:center;font-size:42px;margin:18px 0 0 0;line-height:1}
+h1 span{color:#e50000}
+.sub{text-align:center;font-size:11px;color:#bbb;margin:8px 0 12px 0;letter-spacing:2px}
+.live{text-align:center}
+.live span{background:#e50000;padding:7px 14px;border-radius:20px;font-size:11px;font-weight:bold;display:inline-block}
+.box{background:#161616;border:1px solid #333;border-top:4px solid #e50000;border-radius:16px;padding:16px;margin-top:16px}
+.now{display:flex;gap:12px;align-items:center}
+.cover{width:80px;height:80px;background:#e50000;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:40px}
+.now h2{font-size:20px;margin:0 0 4px 0}
+.now p{font-size:13px;color:#aaa;margin:0}
+audio{width:100%;margin-top:14px}
+.btns{display:flex;gap:8px;margin-top:10px}
+.btns button{flex:1;padding:12px;border-radius:10px;font-weight:bold;border:0;cursor:pointer}
+.b1{background:#e50000;color:#fff}
+.b2{background:#2a2a2a;color:#fff;border:1px solid #444 !important}
+.link{display:block;text-align:center;color:#aaa;font-size:12px;margin-top:12px}
+.titulo{font-size:18px;font-weight:bold;border-bottom:2px solid #e50000;padding-bottom:8px;margin-top:22px;display:flex;justify-content:space-between}
+.item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #222;align-items:center}
+.num{color:#e50000;font-weight:bold;width:28px;text-align:center}
+.info{flex:1}
+.info b{font-size:14px;display:block}
+.info span{font-size:12px;color:#888}
+.tag{font-size:10px;background:#2a2a2a;padding:4px 7px;border-radius:20px}
+.dur{font-size:12px;color:#666}
+.footer{text-align:center;font-size:11px;color:#666;padding:20px 0}
 </style>
 </head>
 <body>
+<div class="wrap">
+<div class="top"><span>NELS1<b>ROCKS</b></span><span>BRASIL</span></div>
+<h1>NELS1<span>ROCKS</span><br>RADIO</h1>
+<div class="sub">HEAVY METAL - THRASH - CLASSIC ROCK</div>
+<div class="live"><span>● NO AR AGORA - METAL 24H</span></div>
 
-<h1>Nels1Rocks.Radio</h1>
-<p class="sub">THRASH METAL - AO VIVO</p>
-<p class="sub2">Slayer, Megadeth, Metallica<br>Sepultura, Testament</p>
-<p style="font-size:54px">🤘💀🤘</p>
-
-<div class="box1">
-<p><b>Nels1Rocks - THRASH NO AR</b></p>
-<audio id="player" controls preload="none">
-<source src="https://stream.laut.fm/forbidden-radio" type="audio/mpeg">
-</audio>
-<p><b>THRASH 24 HORAS</b></p>
-<p><b>BAY AREA THRASH</b></p>
+<div class="box">
+<div class="now">
+<div class="cover">🤘</div>
+<div><h2>Metal Ao Vivo</h2><p id="status">KRAC Radio - Aperta o PLAY 1</p></div>
 </div>
 
-<br>
+<audio id="radio" controls preload="none" src="https://stream.kracradio.com/listen/metal/radio.mp3"></audio>
 
-<div>
-<p>Troca de thrash aqui:</p>
-<button class="btn btn1" onclick="trocar('https://stream.laut.fm/forbidden-radio')">1 - Forbidden</button>
-<button class="btn btn2" onclick="trocar('https://stream.laut.fm/thrashking')">2 - Thrashking</button>
-<button class="btn btn2" onclick="trocar('https://stream.laut.fm/metal-hammer')">3 - Metal Hammer</button>
-<button class="btn btn2" onclick="trocar('https://ice5.somafm.com/metal-128-mp3')">4 - SomaFM Metal</button>
-</div>
-
-<br>
-
-<div class="roxo">
-<div style="font-size:28px">✨</div>
-<h2>Pergunte ao Muse</h2>
-<p>Setlist thrash ou indica um som</p>
-<a class="link" href="https://muse.ai" target="_blank">ABRIR O MUSE IA</a>
-</div>
-
-<br>
-
-<div class="box3">
-<p style="color:#fc0"><b>MUSE NA RADIO</b></p>
-<p id="muse-resposta">O que voce quer ouvir?</p>
-<button class="btn btn1" onclick="museFalar(1)">Indica um thrash</button>
-<button class="btn btn1" onclick="museFalar(2)">Setlist thrash?</button>
-<button class="btn btn1" onclick="museFalar(3)">Voce e o Ultron?</button>
-</div>
-
-<br>
-
-<div class="box3">
-<p style="color:#f00;text-align:center"><b>SETLIST - THRASH 24H</b></p>
-<p style="line-height:2.1">
-01. Slayer - Raining Blood<br>
-02. Metallica - Master of Puppets<br>
-03. Megadeth - Symphony<br>
-04. Sepultura - Roots<br>
-05. Testament - Into The Pit<br>
-06. Exodus - Bonded By Blood<br>
-07. Anthrax - Caught In A Mosh<br>
-08. Pantera - Cowboys<br>
-09. Kreator - Pleasure To Kill<br>
-10. Forbidden - Eyes of Glass
-</p>
-</div>
-
-<p style="font-size:11px;color:#888">Nels1Rocks.Radio - Thrash 24h</p>
-
-<script>
-function trocar(link){
-var a=document.getElementById('player');
-a.src=link;
-a.load();
-a.play();
-}
-function museFalar(n){
-var e=document.getElementById('muse-resposta');
-if(n==1){e.innerText='Vai de Slayer - Raining Blood, depois Testament - Into The Pit!';}
-if(n==2){e.innerText='Slayer, Metallica, Megadeth, Sepultura, Testament!';}
-if(n==3){e.innerText='Sou o Muse, da Meta. Nao sou o Ultron!';}
-}
-</script>
-
-</body>
-</html>
+<div class="btns">
+<button class="b1" onclick="document.getElementById('radio').src='https://stream.kracradio.com/listen/metal/radio.mp3';document.getElementById('radio').play();document.getElementById('status').innerText='KRAC Radio - Tocando'">
