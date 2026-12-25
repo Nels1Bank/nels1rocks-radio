@@ -1,4 +1,4 @@
-
+<
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -33,4 +33,4 @@
 
 <p style="text-align:center">
 <a href="https://wa.me/?text=Ou%C3%A7a%20a%20NELS1ROCKS%20RADIO%20-%20Especial%20de%20Natal%20Metal" target="_blank" style="background:#25D366;color:white;padding:12px 16px;border-radius:10px;font-weight:bold;text-decoration:none;display:inline-block">WhatsApp</a>
-<button style="background:#FFFF00;color:black;border
+<button style="background:#FFFF00;color:black;border:0;padding:12px 16px;border-radius:10px;font
